@@ -53,7 +53,7 @@ jakarta = "jakarta.xml.bind:jakarta.xml.bind-api:4.0.6" # Compiler bug, see: htt
 h2 = "com.h2database:h2:2.6.260"
 sqlite = "org.xerial:sqlite-jdbc:3.55.0.0"
 mysql = "com.mysql:mysql-connector-j:26.10.0"
-mariadb = "org.mariadb.jdbc:mariadb-java-client:3.5.10"
+mariadb = "org.mariadb.jdbc:mariadb-java-client:4.0.0"
 
 # Messaging drivers
 jedis = "redis.clients:jedis:8.1.0"
