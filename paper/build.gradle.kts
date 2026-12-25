@@ -134,7 +134,7 @@ paper { // Options: https://docs.eldoria.de/pluginyml/paper/
     foliaSupported = true
 
     // Dependencies
-    hasOpenClassloader = true
+    hasOpenClassloader = false
     bootstrapDependencies {}
     serverDependencies {
         register("Vault") {
