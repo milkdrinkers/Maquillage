@@ -15,8 +15,8 @@ import org.spongepowered.configurate.ConfigurateException;
 import org.spongepowered.configurate.interfaces.InterfaceDefaultOptions;
 import org.spongepowered.configurate.serialize.TypeSerializerCollection;
 import org.spongepowered.configurate.transformation.ConfigurationTransformation;
-import org.spongepowered.configurate.yaml.NodeStyle;
-import org.spongepowered.configurate.yaml.YamlConfigurationLoader;
+import org.geysermc.configurate.yaml.NodeStyle;
+import org.geysermc.configurate.yaml.YamlConfigurationLoader;
 
 import java.io.File;
 import java.io.IOException;

@@ -54,7 +54,11 @@ subprojects {
         maven("https://repo.essentialsx.net/releases/") // EssentialsX
         maven("https://repo.triumphteam.dev/snapshots/") // Triumph GUI
 
-        maven("https://repo.opencollab.dev/maven-snapshots/")
+        maven("https://repo.opencollab.dev/maven-releases") { // Configurate (GeyserMC fork)
+            content {
+                includeGroup("org.geysermc.configurate")
+            }
+        }
     }
 
     dependencies {

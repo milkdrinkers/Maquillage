@@ -4,7 +4,7 @@ paper-run = "1.21.11"
 commandapi = "12.1.0"
 flyway = "13.15.0"
 jooq = "3.21.10"
-configurate = "4.3.0-GeyserMC-SNAPSHOT"
+configurate = "4.3.0"
 colorparser = "4.2.0"
 threadutil = "1.4.0"
 wordweaver = "0.1.0"
@@ -23,10 +23,10 @@ wordweaver-json = { module = "io.github.milkdrinkers:wordweaver-json-shaded", ve
 yaml = { module = "org.yaml:snakeyaml", version = "2.7" }
 gson = "com.google.code.gson:gson:2.15.0" # Bundled for wordweaver-json-shaded, see paper/build.gradle.kts
 configurate-geantyref = "io.leangen.geantyref:geantyref:2.0.1"
-configurate-interfaces-ap = { module = "org.spongepowered:configurate-extra-interface-ap", version.ref = "configurate" }
-configurate-interfaces-core = { module = "org.spongepowered:configurate-extra-interface", version.ref = "configurate" }
-configurate-core = { module = "org.spongepowered:configurate-core", version.ref = "configurate" }
-configurate-yaml = { module = "org.spongepowered:configurate-yaml", version.ref = "configurate" }
+configurate-interfaces-ap = { module = "org.geysermc.configurate:configurate-extra-interface-ap", version.ref = "configurate" }
+configurate-interfaces-core = { module = "org.geysermc.configurate:configurate-extra-interface", version.ref = "configurate" }
+configurate-core = { module = "org.geysermc.configurate:configurate-core", version.ref = "configurate" }
+configurate-yaml = { module = "org.geysermc.configurate:configurate-yaml", version.ref = "configurate" }
 colorparser-common = { module = "io.github.milkdrinkers:colorparser-common", version.ref = "colorparser" }
 colorparser-paper = { module = "io.github.milkdrinkers:colorparser-paper", version.ref = "colorparser" }
 threadutil-common = { module = "io.github.milkdrinkers:threadutil-common", version.ref = "threadutil" }
