@@ -130,7 +130,7 @@ paper { // Options: https://docs.eldoria.de/pluginyml/paper/
     description = "${rootProject.description}"
     authors = rootProject.authors
     contributors = rootProject.contributors
-    apiVersion = libs.versions.paper.api.get().substringBefore("-R").substringBefore("-pre")
+    apiVersion = libs.versions.paper.api.get().substringBefore("-R").substringBefore("-pre").substringBefore(".build")
     foliaSupported = true
 
     // Dependencies
